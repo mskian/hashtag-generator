@@ -36,7 +36,7 @@
     "vite": "^6.4.6"
   },
   "dependencies": {
-    "alpinejs": "^3.17.5",
+    "alpinejs": "^3.17.6",
     "sanitize-html": "^2.18.2"
   }
 }
